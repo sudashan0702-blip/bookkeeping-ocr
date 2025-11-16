@@ -1,4 +1,53 @@
-# Ignore debug files 
-check_image.py 
-debug_paddleocr.py 
-test_ocr.py 
+**Paste this content:**
+```
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OCR outputs
+data/sample_documents/*_result.png
+data/sample_documents/*_preprocessed.png
+
+# Test files
+check_image.py
+debug_paddleocr.py
+test_ocr.py
+
+# Tesseract installer
+tesseract/
+
+# OS
+.DS_Store
+Thumbs.db
