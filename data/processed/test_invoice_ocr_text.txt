@@ -1,0 +1,49 @@
+INVOICE
+ABC Company Pte Ltd
+123 Business Road
+Singapore 123456
+Tel: +65 6123 4567
+Invoice No:
+INV-2024-001
+Date:
+14 Nov 2024
+Due Date:
+28 Nov 2024
+Customer ID:
+CUST-001
+BILL TO:
+XYZ Corporation
+456 Client Street
+Singapore 654321
+Description
+Qty
+Price
+Amount
+Office Supplies
+5
+$20.00
+$100.00
+Printer Cartridges
+2
+$45.00
+$90.00
+Paper Reams
+10
+$8.50
+$85.00
+Delivery Charge
+1
+$15.00
+$15.00
+Subtotal:
+$290.00
+GST (9%):
+$26.10
+TOTAL:
+$316.10
+PAYMENT INFORMATION
+Bank: ABC Bank
+Account Name: ABC Company Pte Ltd
+Account No: 123-456-789
+Payment Terms: Net 14 days
+Thank you for your business!
