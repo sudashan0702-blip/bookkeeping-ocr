@@ -1,0 +1,75 @@
+{
+  "ocr_metadata": {
+    "engine": "PaddleOCR",
+    "confidence": 0.9966130621579229,
+    "text_length": 584
+  },
+  "extracted_data": {
+    "transaction_number": "INV-2024-001",
+    "date": "2024-11-14",
+    "due_date": "2024-11-28",
+    "subtotal": 290.0,
+    "tax_amount": 26.1,
+    "tax_rate": 9.0,
+    "total_amount": 316.1,
+    "currency": "SGD",
+    "vendor_name": "ABC Company Pte Ltd",
+    "vendor_address": "123 Business Road Singapore 123456 Tel: +65 6123 4567",
+    "vendor_tax_id": null,
+    "customer_name": "XYZ Corporation",
+    "customer_address": "456 Client Street Singapore 654321",
+    "amount_validation": {},
+    "confidence_scores": {
+      "invoice_number": 1.0,
+      "dates": 0.9,
+      "amounts": 0.9999999999999999,
+      "counterparty": 0.7999999999999999
+    },
+    "overall_confidence": 0.9400000000000001,
+    "extraction_status": "PARTIAL"
+  },
+  "validation": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "info": [],
+    "validated_data": {
+      "transaction_number": "INV-2024-001",
+      "date": "2024-11-14",
+      "due_date": "2024-11-28",
+      "subtotal": 290.0,
+      "tax_amount": 26.1,
+      "tax_rate": 9.0,
+      "total_amount": 316.1,
+      "currency": "SGD",
+      "vendor_name": "ABC Company Pte Ltd",
+      "vendor_address": "123 Business Road Singapore 123456 Tel: +65 6123 4567",
+      "vendor_tax_id": null,
+      "customer_name": "XYZ Corporation",
+      "customer_address": "456 Client Street Singapore 654321",
+      "amount_validation": {},
+      "confidence_scores": {
+        "invoice_number": 1.0,
+        "dates": 0.9,
+        "amounts": 0.9999999999999999,
+        "counterparty": 0.7999999999999999
+      },
+      "overall_confidence": 0.9400000000000001,
+      "extraction_status": "PARTIAL"
+    },
+    "validation_summary": "✅ All validations passed"
+  },
+  "classification": {
+    "classification": "AR",
+    "confidence": 0.8571428571428571,
+    "ap_score": 0.14285714285714285,
+    "ar_score": 0.8571428571428571,
+    "reasoning": [
+      "✓ Your company (abc company) is the VENDOR → AR",
+      "✓ Found 2 AP keyword(s): payment terms:, due date:",
+      "✓ Found 4 AR keyword(s): account name:, account no:, payment information",
+      "✓ Invoice with thank you message → likely AR"
+    ],
+    "is_confident": true
+  }
+}
