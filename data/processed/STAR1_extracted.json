@@ -1,0 +1,24 @@
+{
+  "transaction_number": "INV-1763438877376",
+  "date": null,
+  "due_date": null,
+  "subtotal": 1734.0,
+  "tax_amount": 9.0,
+  "tax_rate": 9.0,
+  "total_amount": 1855.38,
+  "currency": "SGD",
+  "vendor_name": "Gibson Guitars",
+  "vendor_address": null,
+  "vendor_tax_id": null,
+  "customer_name": "John Doe",
+  "customer_address": "john@gmail.com",
+  "amount_validation": {},
+  "confidence_scores": {
+    "invoice_number": 0.8,
+    "dates": 0.0,
+    "amounts": 0.8999999999999999,
+    "counterparty": 0.7
+  },
+  "overall_confidence": 0.66,
+  "extraction_status": "PARTIAL"
+}

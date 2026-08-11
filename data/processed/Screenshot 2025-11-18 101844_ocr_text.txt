@@ -1,0 +1,57 @@
+Company Logo
+Qamisan Sdn. Bhd.
+NO.20, Level 3A, Block B2, Meritus  Oasis Corporate Park, No. 2, Jalan PJU 1A/2, Ara Damansara, 47301, Petaling Jaya, Selangor, Malaysia.
++60127389421
+E-INVOICE
+Document code: TEST-12.
+Unique Identifier No: -
+Original Invoice Ref. No: NA
+Invoice Date and Time: 2025-11-12
+Supplier Registration Number: 2039092892033
+Buyer Name: Digi CO. sdn. bhd.
+Buyer Address: B2-3A-01, Level 3A, Block B2, Meritus @ Oasis Corporate Park, No. 2, Jalan PJU 1A2, Ara Damansara, 47301, Petaling
+Jaya, Selangor, Malaysia.
+Buyer Contact Number: + +60117248932
+Buyer Email: digi@1223.com
+Invoice #:
+TEST-12-112
+Date:
+2025-11-12
+Invoice currency code: MYR
+Classification Description
+Quantity
+Unit Price
+Amount
+(RM)
+(RM)
+Discount Tax
+Total
+001
+TEST1
+1.00
+RM
+RM 32.00
+RM 32.00
+RM
+1.92
+33.92
+002
+TEST1
+2.00
+RM 324.00 RM 648.00
+RM
+RM
+38.88 686.88
+Subtotal
+RM 680.00
+Total excluding tax
+RM 680.00
+Total discount
+RM 0.00
+Tax amount
+RM 40.80
+Total including tax
+RM 720.80
+Digital Signature: sada
+Date and Tim e of Validation: 2025-11-12 12:26:00
+Invoice Status: Success

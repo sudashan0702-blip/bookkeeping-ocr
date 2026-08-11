@@ -1,0 +1,56 @@
+Orogonl Soe Tov
+CTM00023 CTM Setia City Mall
+Tea Valley Legacy Sdn Bhd
+202401009164 (1555014-W)
+SST 1D B16-2412-32000082
+Lot LG-110. Lower Ground Floor: 7 Persiaran Setia
+Dagang Bandar Setia Alam Seksyen. U13 Shah
+Alam, 40170 Shah Alarn Selangor
+INVOICE
+Counter
+9974
+Take Away
+Bill No
+310107977
+COMPLETED
+Date
+07/11/2025
+15 10:02
+15 10.06
+Sales Remarks
+Item Name
+Cty
+Price(RM)
+Matcha Milk Tea
+1
+9.90
+70%
+1
+Thai Milk Tea
+1
+066
+70%
+T
+Brown Sugar Pearl
+7
+1.50
+Sub Total
+20.1
+Service Tax(6%)
+1.2
+Rounding
+000
+Grand Total
+RM21.30
+
+Card(MYDEBIT)
+21.30
+Card No
+XXXX
+Client Nane:
+Accumulate Value
+Thank You Please Come Again
+Printed at 07/11/2025 15:10.07
+E-Invoice
+Scan QR to Request
+Request Timeline

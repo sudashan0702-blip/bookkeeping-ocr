@@ -1,0 +1,23 @@
+INVOICE
+Gibson Guitars
+123 Business Street, Singapore 123456
+Invoice #: INV-1763438877376
+Order #: ORD-1763438877376
+Date: 11/18/2025
+BILL TO:
+John Doe
+john@gmail.com
+123445678
+Description
+Qty
+Price
+Total
+Gibson Guitar
+1.00
+$1734.00$1734.00
+Subtotal:
+$1734.00
+Tax (9.00%):
+$121.38
+TOTAL:
+$1855.38

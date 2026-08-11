@@ -1,0 +1,24 @@
+{
+  "transaction_number": null,
+  "date": null,
+  "due_date": null,
+  "subtotal": 1734.0,
+  "tax_amount": 9.0,
+  "tax_rate": 9.0,
+  "total_amount": null,
+  "currency": "SGD",
+  "vendor_name": "Gilbsoun",
+  "vendor_address": null,
+  "vendor_tax_id": "M12345678X",
+  "customer_name": "John Doe",
+  "customer_address": "john@gmail.com",
+  "amount_validation": {},
+  "confidence_scores": {
+    "invoice_number": 0.0,
+    "dates": 0.0,
+    "amounts": 0.5,
+    "counterparty": 0.8999999999999999
+  },
+  "overall_confidence": 0.38,
+  "extraction_status": "FAILED"
+}

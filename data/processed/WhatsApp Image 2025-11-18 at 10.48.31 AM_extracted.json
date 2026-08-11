@@ -1,0 +1,24 @@
+{
+  "transaction_number": null,
+  "date": "2025-11-07",
+  "due_date": null,
+  "subtotal": 20.1,
+  "tax_amount": 1.0,
+  "tax_rate": 6.0,
+  "total_amount": 20.1,
+  "currency": "MYR",
+  "vendor_name": "Tea Valley Legacy Sdn Bhd",
+  "vendor_address": "202401009164 (1555014-W) SST 1D B16-2412-32000082 Lot LG-110. Lower Ground Floor: 7 Persiaran Setia",
+  "vendor_tax_id": null,
+  "customer_name": null,
+  "customer_address": null,
+  "amount_validation": {},
+  "confidence_scores": {
+    "invoice_number": 0.0,
+    "dates": 0.9,
+    "amounts": 0.8999999999999999,
+    "counterparty": 0.6
+  },
+  "overall_confidence": 0.66,
+  "extraction_status": "PARTIAL"
+}

@@ -1,0 +1,119 @@
+{
+  "file_path": "data\\sample_documents\\test_invoice.png",
+  "filename": "test_invoice.png",
+  "status": "success",
+  "timestamp": "2025-11-20T10:53:52.182806",
+  "steps": {
+    "ocr": {
+      "engine": "PaddleOCR",
+      "confidence": 0.9966130621579229,
+      "text_length": 584
+    },
+    "extraction": {
+      "confidence": 0.9400000000000001,
+      "status": "PARTIAL"
+    },
+    "validation": {
+      "is_valid": true,
+      "errors": [],
+      "warnings": []
+    },
+    "classification": {
+      "type": "AR",
+      "confidence": 0.8571428571428571
+    },
+    "categorization": {
+      "category_code": "4100",
+      "category_name": "Service Revenue",
+      "confidence": 0.3
+    }
+  },
+  "transaction_id": 4,
+  "transaction_data": {
+    "id": 4,
+    "number": "INV-2024-001",
+    "date": "2024-11-14",
+    "amount": 316.1,
+    "type": "AR",
+    "category": "Service Revenue",
+    "requires_review": false
+  },
+  "extracted_data": {
+    "transaction_number": "INV-2024-001",
+    "date": "2024-11-14",
+    "due_date": "2024-11-28",
+    "subtotal": 290.0,
+    "tax_amount": 26.1,
+    "tax_rate": 9.0,
+    "total_amount": 316.1,
+    "currency": "SGD",
+    "vendor_name": "ABC Company Pte Ltd",
+    "vendor_address": "123 Business Road Singapore 123456 Tel: +65 6123 4567",
+    "vendor_tax_id": null,
+    "customer_name": "XYZ Corporation",
+    "customer_address": "456 Client Street Singapore 654321",
+    "amount_validation": {},
+    "confidence_scores": {
+      "invoice_number": 1.0,
+      "dates": 0.9,
+      "amounts": 0.9999999999999999,
+      "counterparty": 0.7999999999999999
+    },
+    "overall_confidence": 0.9400000000000001,
+    "extraction_status": "PARTIAL"
+  },
+  "classification": {
+    "classification": "AR",
+    "confidence": 0.8571428571428571,
+    "ap_score": 0.14285714285714285,
+    "ar_score": 0.8571428571428571,
+    "reasoning": [
+      "\u2713 Your company (abc company) is the VENDOR \u2192 AR",
+      "\u2713 Found 2 AP keyword(s): payment terms:, due date:",
+      "\u2713 Found 4 AR keyword(s): account name:, account no:, payment information",
+      "\u2713 Invoice with thank you message \u2192 likely AR"
+    ],
+    "is_confident": true
+  },
+  "categorization": {
+    "category_code": "4100",
+    "category_name": "Service Revenue",
+    "confidence": 0.3,
+    "method": "default",
+    "reasoning": [
+      "No specific category match found - using default"
+    ],
+    "suggestions": []
+  },
+  "validation": {
+    "is_valid": true,
+    "errors": [],
+    "warnings": [],
+    "info": [],
+    "validated_data": {
+      "transaction_number": "INV-2024-001",
+      "date": "2024-11-14",
+      "due_date": "2024-11-28",
+      "subtotal": 290.0,
+      "tax_amount": 26.1,
+      "tax_rate": 9.0,
+      "total_amount": 316.1,
+      "currency": "SGD",
+      "vendor_name": "ABC Company Pte Ltd",
+      "vendor_address": "123 Business Road Singapore 123456 Tel: +65 6123 4567",
+      "vendor_tax_id": null,
+      "customer_name": "XYZ Corporation",
+      "customer_address": "456 Client Street Singapore 654321",
+      "amount_validation": {},
+      "confidence_scores": {
+        "invoice_number": 1.0,
+        "dates": 0.9,
+        "amounts": 0.9999999999999999,
+        "counterparty": 0.7999999999999999
+      },
+      "overall_confidence": 0.9400000000000001,
+      "extraction_status": "PARTIAL"
+    },
+    "validation_summary": "\u2705 All validations passed"
+  }
+}

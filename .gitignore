@@ -50,4 +50,5 @@ tesseract/
 
 # OS
 .DS_Store
-Thumbs.db
+Thumbs.dbcredentials.json 
+token.json 

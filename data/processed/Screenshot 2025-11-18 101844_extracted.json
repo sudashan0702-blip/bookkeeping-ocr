@@ -1,0 +1,24 @@
+{
+  "transaction_number": "TEST-12-112",
+  "date": "2025-11-12",
+  "due_date": null,
+  "subtotal": null,
+  "tax_amount": null,
+  "tax_rate": null,
+  "total_amount": 1.0,
+  "currency": "MYR",
+  "vendor_name": "Company Logo",
+  "vendor_address": "Qamisan Sdn. Bhd.",
+  "vendor_tax_id": null,
+  "customer_name": null,
+  "customer_address": null,
+  "amount_validation": {},
+  "confidence_scores": {
+    "invoice_number": 0.8,
+    "dates": 0.9,
+    "amounts": 0.5,
+    "counterparty": 0.6
+  },
+  "overall_confidence": 0.66,
+  "extraction_status": "PARTIAL"
+}

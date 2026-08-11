@@ -1,0 +1,33 @@
+Gilbsoun
+INVOICE
+Invoice
+INV-
+#:
+1763438877376
+Gibson Guitars
+Date:
+11/18/2025
+Gibson Headquarters 209 10th Ave S Suite 460, Nashville, TN 37203, United
+States
+00 1 615-871-4500
+UEN: 201901234D
+GST: M12345678X
+BILL TO:
+John Doe
+john@gmail.com
+123445678
+Description
+Quantity
+Unit Price
+Amount
+Gibson Guitar
+1.00
+$1734.00
+$1734.00
+544
+Subtotal:
+$1734.00
+Tax (9.00%):
+$121.38
+TOTAL DUE:
+$1855.38
